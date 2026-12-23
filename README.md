@@ -5,7 +5,7 @@
 ### Android Modder • ROM Porter • OPLUS Tweaker • Custom Recovery Builder
 
 <img src="https://img.shields.io/badge/Android-Developer-brightgreen?style=for-the-badge&logo=android"/>
-<img src="https://img.shields.io/badge/Focus-ColorOS%20%7C%20OOS16-blueviolet?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Focus-ColorOS17%20%7C%20OOS16-blueviolet?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-orange?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Platform-MediaTek-red?style=for-the-badge"/>
 <a href="https://t.me/imnotaino"><img src="https://img.shields.io/badge/Telegram-imnotaino-229ED9?style=for-the-badge&logo=telegram"/></a>
